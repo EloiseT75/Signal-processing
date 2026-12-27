@@ -1,0 +1,16 @@
+@'
+# .gitignore du projet
+Audio/
+mini_projets.md
+desktop.ini
+Thumbs.db
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+resultats_test.csv
+'@ | Set-Content -Encoding utf8 .gitignore
+
+git add .gitignore checkpoints/wunet_pairs.pt
+git commit -m "checkpoint et .gitignore"
+git push
